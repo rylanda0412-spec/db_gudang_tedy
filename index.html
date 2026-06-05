@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistem Gudang</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; }
+        .container { width: 800px; margin: auto; background: white; padding: 20px; }
+        input, button { margin: 5px; padding: 5px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #333; padding: 8px; }
+        th { background: #ddd; }
+        a { margin: 5px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+<!-- LOGIN (TAMPILAN SAJA) -->
+<h2>Login Gudang</h2>
+<form>
+    Username: <input type="text"><br>
+    Password: <input type="password"><br>
+    <button>Login</button>
+</form>
+
+<hr>
+
+<!-- DASHBOARD (STATIS) -->
+<h2>Dashboard Gudang</h2>
+<a href="#">Barang</a> |
+<a href="#">Supplier</a> |
+<a href="#">Barang Masuk</a> |
+<a href="#">Barang Keluar</a> |
+<a href="#">Logout</a>
+
+<hr>
+
+<!-- DATA BARANG -->
+<h3>Data Barang</h3>
+<form>
+    Nama: <input type="text"><br>
+    Kategori: <input type="text"><br>
+    Stok: <input type="number"><br>
+    Harga: <input type="number"><br>
+    <button>Tambah</button>
+</form>
+
+<table>
+<tr><th>ID</th><th>Nama</th><th>Kategori</th><th>Stok</th><th>Harga</th></tr>
+<tr><td>1</td><td>Laptop</td><td>Elektronik</td><td>10</td><td>7000000</td></tr>
+<tr><td>2</td><td>Mouse</td><td>Aksesoris</td><td>50</td><td>50000</td></tr>
+</table>
+
+<hr>
+
+<!-- SUPPLIER -->
+<h3>Data Supplier</h3>
+<form>
+    Nama: <input type="text"><br>
+    Alamat: <input type="text"><br>
+    No HP: <input type="text"><br>
+    <button>Tambah</button>
+</form>
+
+<table>
+<tr><th>ID</th><th>Nama</th><th>Alamat</th><th>No HP</th></tr>
+<tr><td>1</td><td>PT Sumber Jaya</td><td>Palembang</td><td>08123456789</td></tr>
+</table>
+
+<hr>
+
+<!-- BARANG MASUK -->
+<h3>Barang Masuk</h3>
+<form>
+    ID Barang: <input type="number"><br>
+    ID Supplier: <input type="number"><br>
+    Tanggal: <input type="date"><br>
+    Jumlah: <input type="number"><br>
+    <button>Tambah</button>
+</form>
+
+<table>
+<tr><th>ID</th><th>Barang</th><th>Supplier</th><th>Tanggal</th><th>Jumlah</th></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>2026-06-01</td><td>5</td></tr>
+</table>
+
+<hr>
+
+<!-- BARANG KELUAR -->
+<h3>Barang Keluar</h3>
+<form>
+    ID Barang: <input type="number"><br>
+    Tanggal: <input type="date"><br>
+    Jumlah: <input type="number"><br>
+    Tujuan: <input type="text"><br>
+    <button>Tambah</button>
+</form>
+
+<table>
+<tr><th>ID</th><th>Barang</th><th>Tanggal</th><th>Jumlah</th><th>Tujuan</th></tr>
+<tr><td>1</td><td>1</td><td>2026-06-03</td><td>2</td><td>Kantor A</td></tr>
+</table>
+
+</div>
+</body>
+</html>
